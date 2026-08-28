@@ -1,0 +1,32 @@
+﻿@model IEnumerable<Product>
+<!DOCTYPE html>
+    <html>
+    <head>
+        <title></title>
+    </head>
+    <body>
+      <h1> Product List </h1>
+      <a asp-action="Create"> Create New </a>
+      <table>
+          <thead>
+              <tr>
+                  <th> Product ID</th>
+                  <th> Product Name </th>
+                  <th> Mfg Name </th>
+                  <th> Price</th>
+              </tr>
+          </thead>
+          <tbody>
+              @foreach(var temp in Model)
+              {
+                 <tr>
+                     <td>@temp.ProductID</td>
+                     <td>@temp.ProductName</td>
+                     <td>@temp.MfgName</td>
+                     <td>@temp.Price</td>
+                 </tr>
+              }
+        </tbody>
+      </table>
+    </body>
+    </html>
