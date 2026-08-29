@@ -4,7 +4,7 @@ using System.Collections.Generic;
 
 namespace RepositoryPatternEx.Repositories
 {
-    public class ProductRepo
+    public class ProductRepo:IProductRepo
     {
         List<Product> products = new List<Product>();
 

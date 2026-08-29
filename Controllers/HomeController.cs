@@ -6,10 +6,10 @@ namespace RepositoryPatternEx.Controllers
 {
     public class HomeController : Controller
     {
-        ProductRepo repo;
-        public HomeController()
+        IProductRepo repo;
+        public HomeController(IProductRepo temp)
         {
-            repo = new ProductRepo();
+            repo = temp;
         }
         public IActionResult Index()
         {
